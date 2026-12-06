@@ -214,7 +214,7 @@ export const products = [
       "images/A4-2.jpg",
     ],
   },
-      {
+      /*{
     id: 14,
     nombre: "Candongas Clásica 8 mm",
     //descripcionCorta: "Aretes tipo gota, esmalte azul.",
@@ -226,7 +226,7 @@ export const products = [
       "images/A5-3.jpg",
 
     ],
-  },
+  },*/
 
   {
     id: 15,
