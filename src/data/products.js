@@ -323,21 +323,21 @@ export const products = [
     ],
   }, */
 
-  /*{
+  {
     id: 21,
-    nombre: "Pulsera Pasin de un pueblo",
+    nombre: "Pulsera Pasion de un pueblo",
     //descripcionCorta: "Pulsera doble carril balines 3mm y erraje rolex en oro laminado 18k.",
     descripcionDetallada: "Elaborada con hilo chino rojo, incorpora cuatro balines de 5 mm en oro laminado y dos neoprenos de color rojo que complementan los colores representativos del equipo. En su eje central destaca el escudo del América de Cali y, en sus extremos, cuenta con dos balines adicionales de 3 mm en sus punteras, logrando un diseño deportivo y distintivo. \n\n Nota: El color del hilo puede personalizarse según la preferencia del cliente.",
     precio: 130000,
     categoria: "Pulseras",
     imagenes: [
-      "images/infinitocafe1.jpg",
-      "images/infinitocafe2.jpg",
-      "images/infinitocafe3.jpg",
+      "images/america.jpeg",
+      "images/america2.jpeg",
+      
     ],
-  },*/
+  },
 
-  /*{
+  {
     id: 22,
     nombre: "Pulsera Azucarera",
     //descripcionCorta: "Pulsera doble carril balines 3mm y erraje rolex en oro laminado 18k.",
@@ -345,11 +345,11 @@ export const products = [
     precio: 130000,
     categoria: "Pulseras",
     imagenes: [
-      "images/infinitocafe1.jpg",
-      "images/infinitocafe2.jpg",
-      "images/infinitocafe3.jpg",
+      "images/cali.jpeg",
+      "images/cali2.jpeg",
+      
     ],
-  },*/
+  },
 
   /*{
     id: 23,
@@ -365,8 +365,50 @@ export const products = [
     ],
   },*/
 
+    {
+    id: 23,
+    nombre: "Pulsera Doble Aura",
+    //descripcionCorta: "Pulsera doble carril balines 3mm y erraje rolex en oro laminado 18k.",
+    descripcionDetallada: "Elaborada con tejido de dos hilos, incorpora seis balines de 6 mm en oro laminado, distribuidos de manera uniforme. En sus extremos cuenta con dos balines adicionales de 3 mm en sus punteras, logrando un diseño minimalista, moderno y elegante. \n\n Nota: El color del hilo puede personalizarse según la preferencia del cliente.",
+    precio: 96000,
+    categoria: "Pulseras",
+    imagenes: [
+      "images/2hilos.jpeg",
+      "images/2hilos2.jpeg",
+      
+    ],
+  },
+
+      {
+    id: 24,
+    nombre: "Pulsera Egipcia Imperial",
+    //descripcionCorta: "Pulsera doble carril balines 3mm y erraje rolex en oro laminado 18k.",
+    descripcionDetallada: "Elaborada con tejido de dos hilos y técnica de tejido egipcio, incorpora ocho balines de 6 mm en oro laminado, distribuidos uniformemente. En sus extremos cuenta con dos balines adicionales de 3 mm en sus punteras, logrando una combinación de textura, brillo y elegancia. \n\n Nota: El color del hilo puede personalizarse según la preferencia del cliente.",
+    precio: 125000,
+    categoria: "Pulseras",
+    imagenes: [
+      "images/2colores.jpeg",
+      "images/2coleres2.jpeg",
+      
+    ],
+  },
+
   {
-    id: 21,
+    id: 25,
+    nombre: "Pulsera Aurora Black",
+    //descripcionCorta: "Pulsera doble carril balines 3mm y erraje rolex en oro laminado 18k.",
+    descripcionDetallada: "Cuenta con tejido mecrame con 4 balines de 6mm , intercalado por 2 balines de 3mm siendo un total de 8, contando los 2 de sus extremos.  \n\n Nota: El color del hilo puede personalizarse según la preferencia del cliente.",
+    precio: 105000,
+    categoria: "Pulseras",
+    imagenes: [
+      "images/negra.jpeg",
+      "images/negra3.jpeg",
+      
+    ],
+  },
+
+  {
+    id: 26,
     nombre: "Pulsera Infinito",
     categoria: "Parejas",
     descripcionCorta: "Edición especial Amor y Amistad.",
@@ -393,7 +435,7 @@ export const products = [
     ],
   },
   {
-    id: 22,
+    id: 27,
     nombre: "Macramé de los 3 deseos",
     categoria: "Parejas",
     descripcionCorta: "Edición especial Amor y Amistad.",
@@ -418,7 +460,7 @@ export const products = [
     ],
   },
   {
-    id: 23,
+    id: 28,
     nombre: "Hilo de los 3 deseos",
     categoria: "Parejas",
     descripcionCorta: "Edición especial Amor y Amistad.",
